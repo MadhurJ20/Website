@@ -17,6 +17,13 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
@@ -240,6 +247,7 @@ p {
 .work,
 .skills,
 .contact {
+  scroll-margin-top: 96px;
   margin-bottom: 28px;
   padding: clamp(28px, 5vw, 56px);
 }
@@ -329,9 +337,7 @@ p {
 
 @media (max-width: 860px) {
   .hero,
-  .cards-grid,
-  .contact,
-  .site-footer {
+  .cards-grid {
     grid-template-columns: 1fr;
   }
 
